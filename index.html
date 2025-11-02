@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="styles.css">
+<link rel="manifest" href="./manifest/manifest.webmanifest" />
+  </head>
+  <body>
+   
+    <form>
+      <label>name</label>
+      <input type="text" id="name" placeholder="Name" required />
+      <br />
+      <span id="nameError"></span>
+      <br /><br />
+
+      <label>age</label>
+      <input
+        style="margin-left: 43px"
+        placeholder="age"
+        type="number"
+        id="age"
+      />
+      <br />
+      <span id="ageError"></span>
+      <br /><br />
+
+      <label>salary</label>
+      <input type="number" placeholder="salary" id="salary" required />
+      <br />
+      <span id="salaryError"></span>
+      <br /><br />
+
+      <select id="department">
+        <option>choose department</option>
+        <option value="os">os</option>
+        <option value="Frontend">Frontend</option>
+      </select>
+      <span id="deptError"></span>
+      <br /><br />
+
+      <br /><br />
+      <div class="btns" style="display: flex">
+        <input class="button" id="add" type="button" value="addEmployee" />
+        <!-- <br><br> -->
+        <select name="" id="sort">
+          <option>choose sort</option>
+          <option value="1">name</option>
+          <option value="2">depart</option>
+        </select>
+        <br><br>
+        <select name="" id="filter">
+          <option>Filter</option>
+          <option value="greater">Age greater than 50</option>
+          <option value="less">Age less or equall 50</option>
+        </select>
+      </div>
+      <table id="_table"></table>
+    </form>
+    <script>
+      window.addEventListener("load", () => {
+        navigator.serviceWorker.register("/sw.js").then(() => {
+        });
+      });
+    </script>
+    <script src="script.js"></script>
+  </body>
+</html>

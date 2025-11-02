@@ -1,0 +1,42 @@
+ span {
+        color: red;
+        font-size: 16px;
+      }
+      form {
+        border: 1px solid #000;
+        padding: 20px;
+        background-color: teal;
+        border-radius: 20px;
+        margin: auto;
+        width: 30%;
+      }
+      label {
+        color: white;
+        font-weight: bold;
+        font-size: 18px;
+        text-transform: capitalize;
+      }
+      input,
+      select {
+        margin-left: 20px;
+        border: 1px solid #000;
+        outline: none;
+        padding: 7px 5px;
+        border-radius: 20px;
+      }
+      .depart {
+        margin-left: 80px;
+      }
+      table {
+        border: 1px solid tomato;
+        border-collapse: collapse;
+        margin-top: 5px;
+        width: 100%;
+      }
+
+      td,
+      th {
+        padding: 10px;
+        border: 1px solid tomato;
+        text-align: center;
+      }
